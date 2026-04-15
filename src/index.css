@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #d32f2f;
+  --color-brand-dark: #b71c1c;
+  --color-medical: #f8fafc;
+}
+
+body {
+  background-color: var(--color-medical);
+  margin: 0;
+  font-family: sans-serif;
+}
